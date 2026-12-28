@@ -15,7 +15,6 @@
     <item type="dimen" name="config_screenBrightnessSettingDefaultFloat">0.4</item>
     <item type="dimen" name="config_screenBrightnessSettingMaximumFloat">1.0</item>
     <item type="dimen" name="config_screenBrightnessSettingMinimumFloat">0.0019311</item>
-    <dimen name="rounded_corner_radius">5dp</dimen>
     <dimen name="rounded_corner_radius_bottom">8dp</dimen>
     <dimen name="rounded_corner_radius_top">8dp</dimen>
     <dimen name="status_bar_height">28dp</dimen>
